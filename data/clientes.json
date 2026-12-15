@@ -1,0 +1,8 @@
+[
+  {"id":"DEMO-001","nombre":"Alex Rivera (demo)","telefono":"000-000-001","correo":"alex.rivera@example.test"},
+  {"id":"DEMO-002","nombre":"Sam Torres (demo)","telefono":"000-000-002","correo":"sam.torres@example.test"},
+  {"id":"DEMO-003","nombre":"Jordan Vega (demo)","telefono":"000-000-003","correo":"jordan.vega@example.test"},
+  {"id":"DEMO-004","nombre":"Taylor Cruz (demo)","telefono":"000-000-004","correo":"taylor.cruz@example.test"},
+  {"id":"DEMO-005","nombre":"Casey Flores (demo)","telefono":"000-000-005","correo":"casey.flores@example.test"},
+  {"id":"DEMO-006","nombre":"Riley Soto (demo)","telefono":"000-000-006","correo":"riley.soto@example.test"}
+]

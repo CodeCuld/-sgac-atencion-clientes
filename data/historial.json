@@ -1,0 +1,56 @@
+[
+  {
+    "numero": "T-001",
+    "clienteId": "DEMO-001",
+    "nombreCliente": "Alex Rivera (demo)",
+    "fechaCreacion": "2026-12-13T08:30",
+    "fechaAtencion": "2026-12-13T08:42",
+    "estado": "ATENDIDO",
+    "motivo": ""
+  },
+  {
+    "numero": "T-002",
+    "clienteId": "DEMO-003",
+    "nombreCliente": "Jordan Vega (demo)",
+    "fechaCreacion": "2026-12-13T08:45",
+    "fechaAtencion": "2026-12-13T08:56",
+    "estado": "ATENDIDO",
+    "motivo": ""
+  },
+  {
+    "numero": "T-003",
+    "clienteId": "DEMO-005",
+    "nombreCliente": "Casey Flores (demo)",
+    "fechaCreacion": "2026-12-13T09:00",
+    "fechaAtencion": "2026-12-13T09:08",
+    "estado": "CANCELADO",
+    "motivo": "Ejemplo de cancelación"
+  },
+  {
+    "numero": "T-004",
+    "clienteId": "DEMO-002",
+    "nombreCliente": "Sam Torres (demo)",
+    "fechaCreacion": "2026-12-13T09:10",
+    "fechaAtencion": "2026-12-13T09:19",
+    "estado": "ATENDIDO",
+    "motivo": ""
+  },
+  {
+    "numero": "T-005",
+    "clienteId": "DEMO-002",
+    "nombreCliente": "Sam Torres (demo)",
+    "fechaCreacion": "2026-12-13T09:20",
+    "fechaAtencion": "2026-12-13T17:54:55.470430200",
+    "estado": "ATENDIDO",
+    "motivo": ""
+  },
+  {
+    "numero": "T-006",
+    "clienteId": "DEMO-004",
+    "nombreCliente": "Taylor Cruz (demo)",
+    "fechaCreacion": "2026-12-13T09:35",
+    "fechaAtencion": "2026-12-13T17:55:22.345277800",
+    "estado": "CANCELADO",
+    "motivo": "Tiempo"
+  }
+]
